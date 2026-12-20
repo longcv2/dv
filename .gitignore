@@ -1,0 +1,29 @@
+# =========================
+# AUTO GIT UPLOADER V7 SHIELD
+# =========================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# C/C++
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+
+# OS/IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

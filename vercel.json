@@ -1,20 +1,33 @@
 {
   "version": 2,
-  "cleanUrls": true,
-  "headers": [
+  "rewrites": [
     {
-      "source": "/api/generate-profile",
-      "headers": [
-        { "key": "Content-Type", "value": "application/x-apple-aspen-config; charset=utf-8" },
-        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
-      ]
+      "source": "/dns-query/(.*)",
+      "destination": "/api/index.py"
     },
     {
-      "source": "/(.*)\\.mobileconfig",
-      "headers": [
-        { "key": "Content-Type", "value": "application/x-apple-aspen-config; charset=utf-8" },
-        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
-      ]
+      "source": "/dns-query",
+      "destination": "/api/index.py"
+    },
+    {
+      "source": "/locket_gold.mobileconfig",
+      "destination": "/api/index.py"
+    },
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/index.py"
+    },
+    {
+      "source": "/v1/(.*)",
+      "destination": "/api/index.py"
+    },
+    {
+      "source": "/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/status.json",
+      "destination": "/status.json"
     }
   ]
 }
